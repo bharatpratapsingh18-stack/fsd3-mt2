@@ -6,7 +6,7 @@ const CATEGORIES = ['Workshop', 'Seminar', 'Hackathon', 'Competition'];
 const INITIAL_FORM = {
   title: '',
   description: '',
-  category: 'Workshop',
+  category: 'Workshop',  
   venue: '',
   eventDate: '',
   maxParticipants: '',
