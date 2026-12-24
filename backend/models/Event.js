@@ -4,7 +4,7 @@ const EVENT_CATEGORIES = ['Workshop', 'Seminar', 'Hackathon', 'Competition'];
 
 const eventSchema = new mongoose.Schema(
   {  
-    title: {
+    title: {   
       type: String,
       required: [true, 'Event title is required'],
       trim: true,
