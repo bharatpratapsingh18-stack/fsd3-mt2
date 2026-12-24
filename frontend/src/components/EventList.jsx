@@ -18,7 +18,7 @@ const getCategoryBadgeClass = (category) => {
     case 'Hackathon':
       return 'badge-hackathon';
     case 'Competition':
-      return 'badge-competition';
+      return 'badge-competition';  
     default:
       return 'badge-workshop';
   }
