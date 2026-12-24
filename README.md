@@ -1,8 +1,14 @@
 # Campus Event Registration System (`fsd3-mt2`)
 
+## Live Deployment (Render)
+- **Frontend:** https://fsd3-mt2-frontend-n73t.onrender.com
+- **Backend API:** https://fsd3-mt2-yb7h.onrender.com
+  - Events API: https://fsd3-mt2-yb7h.onrender.com/api/events
+  - Registrations API: https://fsd3-mt2-yb7h.onrender.com/api/registrations
+
 Full Stack Development – MT2 Practical Examination project built using **React.js (Vite)**, **Node.js**, **Express.js**, **MongoDB**, and **Mongoose**.
 
-> **Before submitting:** Update your Roll Number and Name in [`frontend/src/components/Footer.jsx`](frontend/src/components/Footer.jsx) so they appear in the footer of every page.
+**Submitted by:** Bharat Pratap Singh (`2500320100391`)
 
 ---
 
