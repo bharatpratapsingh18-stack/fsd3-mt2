@@ -8,7 +8,7 @@ import Registrations from './pages/Registrations';
 
 const VALID_PAGES = ['dashboard', 'events', 'register', 'registrations'];
 
-const getPageFromHash = () => {
+const getPageFromHash = () => { 
   const hash = window.location.hash.replace(/^#\/?/, '').trim().toLowerCase();
   return VALID_PAGES.includes(hash) ? hash : 'dashboard';
 };
