@@ -8,7 +8,7 @@ const registrationSchema = new mongoose.Schema(
       trim: true,
     },
     rollNumber: {
-      type: String,
+      type: String,  
       required: [true, 'Roll number is required'],
       trim: true,
       uppercase: true,
