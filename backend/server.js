@@ -9,16 +9,19 @@ dotenv.config();
 
 const app = express();
 
-// CORS configuration (supports comma-separated CLIENT_URL values for dev/Render)
+// CORS configuration (allows local dev hosts + comma-separated CLIENT_URL values for Render)
 const allowedOrigins = process.env.CLIENT_URL
   ? process.env.CLIENT_URL.split(',').map((origin) => origin.trim()).filter(Boolean)
   : null;
+
+const isLocalhostOrigin = (origin) =>
+  /^https?:\/\/(localhost|127\.0\.0\.1)(:\d+)?$/.test(origin);
 
 app.use(
   cors({
     origin: (origin, callback) => {
       // Allow requests with no origin (curl, Postman, server-to-server)
-      if (!origin || !allowedOrigins || allowedOrigins.includes('*')) {
+      if (!origin || !allowedOrigins || allowedOrigins.includes('*') || isLocalhostOrigin(origin)) {
         return callback(null, true);
       }
       if (allowedOrigins.includes(origin)) {
