@@ -63,7 +63,7 @@ app.use((err, req, res, next) => {
   }
   return res.status(err.statusCode || 500).json({
     message: err.message || 'Internal Server Error',
-  });
+  });  
 });
 
 const PORT = process.env.PORT || 5000;
